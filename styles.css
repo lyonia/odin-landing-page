@@ -1,0 +1,142 @@
+@font-face {
+    font-family: "Monospace Typewriter";
+    src: url('fonts/MonospaceTypewriter.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: "Pixel Love";
+    src: url('fonts/CsWillardPixelRegularDemo-BL2MG.otf');
+}
+
+
+h1 {
+    font-family: "Pixel Love";
+    font-size: 100pt;
+    line-height: 100px;
+    margin: 0;
+    font-weight: 100;
+}
+
+h2 {
+    font-family: "Pixel Love";
+    font-size: 50pt;
+    line-height: 50px;
+    font-weight: 100;
+}
+
+body,
+.webpage {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    font-family: "Monospace Typewriter";
+    font-size:medium;
+}
+
+.header,
+.webpage div,
+.footer {
+    display: flex;
+}
+
+.light {
+    color: #4E2C23;
+}
+
+.dark {
+    color: #FFDAB9;
+}
+
+#b-1 {
+    background-color: #E2725B;
+    color:papayawhip;
+    padding: 10px;
+    width: 250px;
+    border-radius: 10px;
+    font-family: "Monospace Typewriter";
+    font-size: medium;
+}
+
+/* ----------HEADER---------- */
+.header {
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 100px;
+    background-color: #4E2C23;
+}
+
+.header ul {
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+}
+
+/* ----------WEBPAGE---------- */
+#s-hero {
+    background-image: linear-gradient(to bottom, #4E2C23, #E2725B, #FFDAB9);
+    gap: 100px;
+    padding: 80px 100px;
+}
+
+#s-hero .text {
+    flex-direction: column;
+    gap: 30px;
+}
+
+#s-info {
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 100px;
+    background-color: #FFDFB9;
+}
+
+#s-info ul {
+    display: flex;
+    list-style-type: none;
+    justify-content:space-evenly;
+    flex: 1 1 50px;
+    margin: 50px auto;
+    padding: 0px;
+    gap: 50px;
+}
+
+#s-info li {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 50px;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+#s-info img {
+    height: 50px;
+}
+
+#s-quote {
+    background-color: #E2725B;
+    flex-direction: column;
+    padding: 60px 100px;
+    gap: 15px;
+}
+
+#quote-text {
+    align-self: flex-start;
+    font-style: italic;
+    font-size:1.2em;
+}
+
+#quote-author {
+    align-self: flex-end;
+    padding: 0;
+}
+
+/* ----------FOOTER---------- */
+.footer {
+    margin: auto 0 0 0;
+    padding: 10px 50px;
+    font-size:medium;
+    background-color: #4E2C23;
+    justify-content: center;
+    align-items: center;
+}
